@@ -1,7 +1,7 @@
 Integrantes e mini currículos:
 
 Guilherme da Costa Sampaio Pinto | TIA: 32011059
-*Formação Acadêmica:
+* Formação Acadêmica:
  Ensino Médio Completo; 
  Ensino Superior: Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
 * Atuação profissional: nenhuma
