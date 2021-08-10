@@ -9,6 +9,12 @@ Guilherme da Costa Sampaio Pinto | TIA: 32011059
 * Interesses profissionais: desenvolvimento de software e desenvolvimento web
 
 Flávio Kenzo Nishiyama | TIA: 32031890
+* Formação Acadêmica:
+ Ensino Médio Completo: ...;
+ Ensino Superior: Universidade Presbiteriana Mackenzie – Bacharel em Ciência da Computação
+* Atuação profissional: ...
+* Interesses pessoais: ...
+* Interesses profissionais: ...
 
 Nicolas Kanamaru de Oliveira | TIA: 32050631
 * Formação Acadêmica:
